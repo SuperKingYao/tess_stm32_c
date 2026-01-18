@@ -1,0 +1,12 @@
+.\port.o: ..\..\Source\portable\RVDS\ARM_CM3\port.c
+.\port.o: ..\..\Source\include\FreeRTOS.h
+.\port.o: G:\Keil_v5.37\ARM\Compiler5.06\Bin\..\include\stddef.h
+.\port.o: G:\Keil_v5.37\ARM\Compiler5.06\Bin\..\include\stdint.h
+.\port.o: ..\CORTEX_STM32F103_Keil\FreeRTOSConfig.h
+.\port.o: ..\..\Source\include\projdefs.h
+.\port.o: ..\..\Source\include\portable.h
+.\port.o: ..\..\Source\include\deprecated_definitions.h
+.\port.o: ..\..\Source\include\../../Source/portable/RVDS/ARM_CM3/portmacro.h
+.\port.o: ..\..\Source\include\mpu_wrappers.h
+.\port.o: ..\..\Source\include\task.h
+.\port.o: ..\..\Source\include\list.h
